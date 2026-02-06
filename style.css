@@ -1,0 +1,246 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+#hero {
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+  color: #fff;
+}
+#nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+#nav a {
+  text-decoration: none;
+  color: #fff;
+  margin: 2.2rem 4rem;
+  text-transform: capitalize;
+  font-weight: 520;
+  font-size: 18px;
+}
+#nav h2 {
+  text-decoration: none;
+  color: #fff;
+  margin: 2.2rem 4rem;
+  font-size: 15px;
+}
+#heading{
+    margin-top: 2.8rem;
+}
+#heading h1 {
+  font-size: 10vw;
+  text-transform: uppercase;
+  font-weight: 500;
+  line-height: 1;
+  opacity: .6;
+  margin-left: 50px;
+}
+#heading #secondh1{
+    margin-left: 15rem;
+}
+.block-text{
+    width: fit-content;
+    /* background-color: gray; */
+}
+.block-text h5{
+    text-align: right;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+#choto-heading{
+    margin-top: 9.5rem;
+}
+#choto-heading h5{
+    text-align: right;
+    align-items: end;
+    text-transform: uppercase;
+    font-size: 15px;
+    margin-right: 3rem;
+    font-weight: 600;
+}
+#hero-footer{
+  width: 100%;
+  position: absolute;
+  bottom: 3%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 5px 1.8vw;
+}
+#hero-footer a{
+  text-decoration: none;
+  font-size: 1rem;
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+#hero-footer i{
+  font-weight: 400;
+  font-size: 17px;
+  font-weight: 800;
+  cursor: pointer;
+}
+#hero-footer #icons{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+#icons .circle{
+  color: #111;
+  width: 25px;
+  height: 25px;
+  background-color: #d3d3d3bb;
+  border-radius: 50%;
+  font-size: 25px;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Second Landing Page */
+
+#second{
+  width: 100%;
+  /* height: 100vh; */
+  background-color: black;
+  padding-top: 150px;
+  overflow: hidden;
+  color: #fff;
+}
+.elem{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 88%;
+  border-top: 1px solid #888;
+  margin-left: 3vw;
+  padding: 4vw 1vw;
+  position: relative;
+  /* overflow: hidden; */
+}
+.elem h1{
+  text-transform: uppercase;
+  font-size: 8rem;
+  font-weight: 500;
+  opacity: .6;
+}
+.elem h5{
+  font-size: 15px;
+}
+.elem img{
+  position: absolute;
+  /* overflow: hidden; */
+  width: 300px;
+  height: 300px;
+  z-index: 999;
+  /* opacity: 0; */
+  display: none;
+}
+
+#third{
+  width: 100vw;
+  height: 100vh;
+  background-color: black;
+}
+#about{
+  display: flex;
+  align-items: center;
+  /* justify-content: space-between; */
+  background-color: black;
+  gap: 80px;
+  padding: 10vw 5vw;
+  padding-left: 39vw;
+  color: #fff;
+
+}
+#about img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+#text-about{
+  width: 26rem;
+}
+#text-about h5{
+  opacity: .7;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+#text-about #para{
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+#text-about a{
+  text-decoration: none;
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+#subscribe{
+  background-color: black;
+  color: #fff;
+  padding: 20px 40px;
+  margin-bottom: 50px;
+}
+#subscribe h5{
+  text-transform: uppercase;
+  line-height: 1.5;
+  opacity: .7;
+  font-weight: 500;
+}
+#subscribe h3{
+  text-transform: uppercase;
+  line-height: 1.5;
+  font-weight: 600;
+  font-size: 15px;
+}
+#subscribe i{
+  margin-left: 5px;
+  border-radius: 50%;
+  padding: 5px;
+  border: 1px solid #8e8e8e;
+  background-color: #8e8e8e;
+  color: black;
+  cursor: pointer;
+}
+#footer{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black;
+  margin: 120px 30px;
+}
+#footer a{
+  text-decoration: none;
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#footerleft a{
+  margin: 20px 30px;
+}
+#footerright a{
+  margin: 20px 30px;
+}
+
